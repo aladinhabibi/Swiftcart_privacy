@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SwiftCart — Politique de confidentialité</title>
+  <meta name="description" content="Politique de confidentialité de l'application mobile SwiftCart." />
+  <style>
+    :root {
+      --primary: #5B6FFF;
+      --accent: #A855F7;
+      --text: #14152A;
+      --muted: #6B6F8A;
+      --bg: #F6F7FF;
+      --card: #FFFFFF;
+      --border: #E2E4F2;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+    }
+    .hero {
+      background: linear-gradient(135deg, #22D3EE 0%, #5B6FFF 50%, #A855F7 100%);
+      color: white;
+      padding: 64px 24px 48px;
+      text-align: center;
+    }
+    .hero h1 { margin: 0 0 8px; font-size: 32px; font-weight: 700; letter-spacing: -0.5px; }
+    .hero p { margin: 0; opacity: 0.95; font-size: 15px; }
+    main {
+      max-width: 820px;
+      margin: -24px auto 64px;
+      padding: 0 20px;
+    }
+    .card {
+      background: var(--card);
+      border-radius: 24px;
+      padding: 36px 32px;
+      box-shadow: 0 12px 40px rgba(91, 111, 255, 0.08);
+      border: 1px solid var(--border);
+    }
+    h2 {
+      color: var(--primary);
+      font-size: 20px;
+      margin-top: 32px;
+      margin-bottom: 12px;
+      padding-bottom: 8px;
+      border-bottom: 2px solid var(--bg);
+    }
+    h2:first-child { margin-top: 0; }
+    h3 { color: var(--text); font-size: 16px; margin: 20px 0 8px; }
+    p, li { color: var(--text); font-size: 15px; }
+    li { margin-bottom: 6px; }
+    a { color: var(--primary); text-decoration: none; font-weight: 500; }
+    a:hover { text-decoration: underline; }
+    .meta {
+      font-size: 13px;
+      color: var(--muted);
+      margin-bottom: 24px;
+      padding: 12px 16px;
+      background: var(--bg);
+      border-radius: 12px;
+      border-left: 3px solid var(--primary);
+    }
+    .footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 13px;
+      margin-top: 32px;
+      padding: 24px;
+    }
+    .footer a { color: var(--accent); }
+    code {
+      background: var(--bg);
+      padding: 2px 6px;
+      border-radius: 4px;
+      font-size: 13px;
+    }
+  </style>
+</head>
+<body>
+  <div class="hero">
+    <h1>Politique de confidentialité</h1>
+    <p>SwiftCart — Application mobile e-commerce</p>
+  </div>
+
+  <main>
+    <div class="card">
+      <div class="meta">
+        <strong>Dernière mise à jour :</strong> 13 mai 2026<br />
+        <strong>Application :</strong> SwiftCart (<code>com.swiftcart.mobile</code>)<br />
+        <strong>Éditeur :</strong> Aladin Habibi
+      </div>
+
+      <h2>1. Introduction</h2>
+      <p>
+        La présente politique de confidentialité décrit la manière dont l'application mobile
+        <strong>SwiftCart</strong> (« l'Application ») collecte, utilise et protège les
+        informations des utilisateurs. En téléchargeant et en utilisant SwiftCart, vous
+        acceptez les pratiques décrites dans ce document.
+      </p>
+      <p>
+        SwiftCart est une application de démonstration développée dans un cadre académique
+        (Projet de Fin d'Études). Elle simule l'expérience d'une boutique en ligne et ne
+        traite pas de véritables paiements ni d'expéditions réelles.
+      </p>
+
+      <h2>2. Informations que nous collectons</h2>
+
+      <h3>2.1 Données saisies par l'utilisateur</h3>
+      <p>
+        Lorsque vous utilisez SwiftCart, vous pouvez fournir les informations suivantes,
+        uniquement à des fins de démonstration :
+      </p>
+      <ul>
+        <li>Nom et prénom (création de compte)</li>
+        <li>Adresse e-mail (connexion / création de compte)</li>
+        <li>Adresse de livraison (étape de paiement simulée)</li>
+        <li>Numéro de carte bancaire simulé (jamais traité par un véritable processeur de paiement)</li>
+      </ul>
+
+      <h3>2.2 Données stockées localement</h3>
+      <p>
+        Les informations suivantes sont stockées <strong>uniquement sur votre appareil</strong>
+        (via <code>shared_preferences</code>) et ne sont jamais envoyées vers un serveur :
+      </p>
+      <ul>
+        <li>Préférences d'interface (thème clair/sombre, langue)</li>
+        <li>Contenu de votre panier et de votre liste de souhaits</li>
+        <li>Historique de commandes simulées</li>
+        <li>Profil utilisateur démo</li>
+      </ul>
+
+      <h3>2.3 Permissions de l'appareil</h3>
+      <p>
+        SwiftCart peut demander l'accès aux ressources suivantes de votre appareil :
+      </p>
+      <ul>
+        <li><strong>Appareil photo</strong> : pour permettre la sélection d'une photo de profil</li>
+        <li><strong>Galerie / Bibliothèque photos</strong> : pour le même usage</li>
+        <li><strong>Internet</strong> : pour charger les images de produits</li>
+      </ul>
+      <p>
+        Ces accès ne sont activés qu'à votre demande explicite et peuvent être révoqués à
+        tout moment depuis les paramètres de votre appareil.
+      </p>
+
+      <h2>3. Utilisation des données</h2>
+      <p>Les informations collectées servent exclusivement à :</p>
+      <ul>
+        <li>Personnaliser votre expérience utilisateur</li>
+        <li>Conserver votre panier et vos préférences entre les sessions</li>
+        <li>Simuler le parcours d'achat complet (catalogue, panier, paiement, confirmation)</li>
+        <li>Améliorer la qualité et la stabilité de l'application</li>
+      </ul>
+      <p>
+        <strong>SwiftCart ne réalise aucune transaction financière réelle.</strong>
+        Aucune donnée bancaire saisie n'est transmise à un quelconque processeur de paiement,
+        banque ou tierce partie.
+      </p>
+
+      <h2>4. Partage des données</h2>
+      <p>
+        SwiftCart <strong>ne partage, ne vend, ni ne loue</strong> vos données personnelles à
+        des tiers. L'Application ne contient aucun outil de publicité, de pistage publicitaire
+        ni d'analyse comportementale.
+      </p>
+      <p>
+        Les seules connexions réseau effectuées par l'Application concernent le chargement
+        d'images de produits depuis des services publics (Unsplash) à des fins de présentation.
+        Ces requêtes ne contiennent aucune donnée personnelle.
+      </p>
+
+      <h2>5. Sécurité des données</h2>
+      <p>
+        Toutes les données saisies dans SwiftCart sont conservées localement sur votre
+        appareil. Aucune information n'est synchronisée ni sauvegardée sur des serveurs
+        distants. La sécurité de vos données dépend donc principalement de la sécurité de
+        votre propre appareil.
+      </p>
+      <p>
+        Nous recommandons à tout utilisateur d'activer un verrouillage par code, empreinte
+        digitale ou reconnaissance faciale sur son appareil afin de protéger l'accès aux
+        données qu'il contient.
+      </p>
+
+      <h2>6. Conservation et suppression</h2>
+      <p>
+        Les données stockées localement sont conservées tant que vous n'avez pas désinstallé
+        l'Application ou effacé ses données depuis les paramètres système.
+      </p>
+      <p>
+        Vous pouvez à tout moment :
+      </p>
+      <ul>
+        <li>Vider votre panier et votre liste de souhaits depuis l'Application</li>
+        <li>Vous déconnecter de votre compte démo</li>
+        <li>Effacer toutes les données via : <em>Paramètres &rsaquo; Applications &rsaquo; SwiftCart &rsaquo; Stockage &rsaquo; Effacer les données</em></li>
+        <li>Désinstaller l'Application, ce qui supprime définitivement toutes les données locales</li>
+      </ul>
+
+      <h2>7. Confidentialité des enfants</h2>
+      <p>
+        SwiftCart n'est pas spécifiquement destinée aux enfants de moins de 13 ans. Nous ne
+        collectons pas sciemment d'informations personnelles auprès de mineurs. Si vous êtes
+        parent ou tuteur et que vous pensez que votre enfant a saisi des informations
+        personnelles dans l'Application, veuillez nous contacter pour que nous puissions
+        prendre les mesures appropriées.
+      </p>
+
+      <h2>8. Vos droits (RGPD)</h2>
+      <p>
+        Conformément au Règlement Général sur la Protection des Données (RGPD), vous disposez
+        des droits suivants :
+      </p>
+      <ul>
+        <li><strong>Droit d'accès</strong> : consulter les données que nous détenons à votre sujet</li>
+        <li><strong>Droit de rectification</strong> : corriger toute information erronée</li>
+        <li><strong>Droit à l'effacement</strong> : demander la suppression de vos données</li>
+        <li><strong>Droit à la portabilité</strong> : récupérer vos données dans un format lisible</li>
+        <li><strong>Droit d'opposition</strong> : refuser certains traitements</li>
+      </ul>
+      <p>
+        Comme toutes les données sont stockées localement sur votre appareil, vous pouvez
+        exercer la plupart de ces droits directement depuis les paramètres de l'Application
+        ou ceux de votre téléphone.
+      </p>
+
+      <h2>9. Modifications de cette politique</h2>
+      <p>
+        Cette politique de confidentialité peut être mise à jour ponctuellement afin de
+        refléter les évolutions de l'Application ou des exigences légales. La date de
+        dernière mise à jour est indiquée en haut de cette page. Nous vous recommandons de
+        consulter régulièrement cette page pour rester informé.
+      </p>
+
+      <h2>10. Contact</h2>
+      <p>
+        Pour toute question concernant cette politique de confidentialité ou l'utilisation
+        de vos données, vous pouvez nous joindre à l'adresse suivante :
+      </p>
+      <ul>
+        <li><strong>E-mail</strong> : <a href="mailto:aladinhabibii@gmail.com">aladinhabibii@gmail.com</a></li>
+        <li><strong>Développeur</strong> : Aladin Habibi</li>
+        <li><strong>Application</strong> : SwiftCart (<code>com.swiftcart.mobile</code>)</li>
+      </ul>
+    </div>
+
+    <div class="footer">
+      © 2026 SwiftCart — Projet de Fin d'Études.<br />
+      Hébergé sur <a href="https://github.com/">GitHub Pages</a>.
+    </div>
+  </main>
+</body>
+</html>
